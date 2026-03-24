@@ -10,12 +10,12 @@ This repository contains a collection of algorithms and homework assignments foc
     * **Jupyter Notebook**: Full analysis and algorithmic approach.
     * **`tsp_solution_map_with_dates.html`**: An interactive map visualization of the TSP route.
     * **`calendar.jpg`**: Supporting temporal data for the optimization logic.
-* **`/Portfolio_Optimization/`**: Independent study on Risk/Return portfolio simulations, utilizing efficient frontier optimization techniques.
+* **`/Portfolio_Optimization/`**: OPtimization problem that aim to replicate the SP500 with the minimum basket of options.
 
 ## Algorithms Explored
 - **Traveling Salesman Problem (TSP)**: Solving for optimal routes with temporal constraints.
 - **Routing Heuristics**: Implementing and comparing search strategies.
-- **Portfolio Optimization**: Balancing risk and return in financial simulations.
+- **Portfolio Optimization**: Balancing transactions costs and returns.
 
 ## Visualization
 The project includes interactive HTML maps to better understand the spatial-temporal results of the optimization algorithms.
